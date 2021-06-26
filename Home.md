@@ -1,5 +1,7 @@
 Welcome to the api.NET wiki!
 
+[Configuracion](https://github.com/skca91/api.NET/wiki/Configuracion)
+
 # **Rutas de personajes**
 ***
 ## Listado de personajes
